@@ -1,11 +1,10 @@
 # 👋 Hi, I'm Udaya Bhaskar Putta!
 
 ## 🚀 Computational Engineering & CFD Specialist
-🔭 I’m currently pursuing an M.Sc. in Computational Engineering @ Friedrich-Alexander-Universität (FAU) Erlangen, Germany.
-🌱 I’m passionate about Computational Fluid Dynamics (CFD), high-performance computing (HPC), and turbulence modeling.
-⚙️ Bringing 3+ years of professional automotive industry experience, combining technical project management with analytical engineering.
+🔭 I’m currently pursuing an M.Sc. in Computational Engineering @ Friedrich-Alexander-Universität (FAU) Erlangen, Germany.··
+🌱 I’m passionate about Computational Fluid Dynamics (CFD), high-performance computing (HPC), and turbulence modeling.··
+⚙️ Bringing 3+ years of professional automotive industry experience, combining technical project management with analytical engineering.··
 💡 Proficient in Python, C++, CUDA, MPI, OpenMP, OpenFOAM, Paraview and Simcenter STAR-CCM+.
-
 ---
 
 ### 🔧 Tech Stack & Engineering Tools
